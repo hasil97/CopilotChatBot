@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <PropertyGroup>
+    <PackageJsonName Condition="$(PackageJsonName) == ''">copilot-chat-bot</PackageJsonName>
+    <PackageJsonVersion Condition="$(PackageJsonVersion) == ''">1.0.0</PackageJsonVersion>
+    <PackageJsonPrivate Condition="$(PackageJsonPrivate) == ''">true</PackageJsonPrivate>
+    <PackageJsonDescription Condition="$(PackageJsonDescription) == ''">A minimal GitHub Copilot Chat clone POC with model selection and debug visibility</PackageJsonDescription>
+    <PackageJsonScriptsDev Condition="$(PackageJsonScriptsDev) == ''">concurrently "npm run dev:server" "npm run dev:client"</PackageJsonScriptsDev>
+    <PackageJsonScriptsDevServer Condition="$(PackageJsonScriptsDevServer) == ''">cd server &amp;&amp; npm run dev</PackageJsonScriptsDevServer>
+    <PackageJsonScriptsDevClient Condition="$(PackageJsonScriptsDevClient) == ''">cd client &amp;&amp; npm run dev</PackageJsonScriptsDevClient>
+    <PackageJsonScriptsInstallAll Condition="$(PackageJsonScriptsInstallAll) == ''">npm install &amp;&amp; cd server &amp;&amp; npm install &amp;&amp; cd ../client &amp;&amp; npm install</PackageJsonScriptsInstallAll>
+    <PackageJsonDevdependenciesConcurrently Condition="$(PackageJsonDevdependenciesConcurrently) == ''">^9.1.0</PackageJsonDevdependenciesConcurrently>
+  </PropertyGroup>
+</Project>
