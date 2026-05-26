@@ -63,6 +63,7 @@ export default function App() {
         <ModelSelector
           selectedModel={chat.selectedModel}
           onSelect={chat.setSelectedModel}
+          tokenSource={auth.tokenSource}
         />
 
         <label className="flex items-center gap-1.5 text-xs text-gray-500 cursor-pointer">

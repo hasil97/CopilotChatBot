@@ -17,7 +17,8 @@ const ANTHROPIC_DIRECT_MODELS = [
 ];
 
 function isAnthropicDirectModel(model: string): boolean {
-  return ANTHROPIC_DIRECT_MODELS.includes(model);
+  // Match known models or any model ID that looks like an Anthropic model
+  return ANTHROPIC_DIRECT_MODELS.includes(model) || model.startsWith('claude-');
 }
 
 interface ChatMessage {

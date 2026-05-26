@@ -8,6 +8,7 @@ import dotenv from 'dotenv';
 import { authRouter } from './routes/auth.js';
 import { chatRouter } from './routes/chat.js';
 import { devopsRouter } from './routes/devops.js';
+import { modelsRouter } from './routes/models.js';
 
 dotenv.config({ path: '../.env' });
 
@@ -50,6 +51,7 @@ declare module 'express-session' {
 app.use('/api/auth', authRouter);
 app.use('/api/chat', chatRouter);
 app.use('/api/devops', devopsRouter);
+app.use('/api/models', modelsRouter);
 
 // Health check
 app.get('/api/health', (_req, res) => {

@@ -28,4 +28,15 @@ export const modelService = {
     const model = MODELS.find((m) => m.id === modelId);
     return model?.backend || 'github';
   },
+
+  async fetchAnthropicModels(): Promise<AiModel[]> {
+    try {
+      const res = await fetch('/api/models/anthropic', { credentials: 'include' });
+      if (!res.ok) return [];
+      const data = await res.json();
+      return data.models || [];
+    } catch {
+      return [];
+    }
+  },
 };
